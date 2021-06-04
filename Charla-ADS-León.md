@@ -1,6 +1,32 @@
 Charla Asociación Desarrollo Software - Universidad León  
 4 de Junio de 2021  
 
-# Presentación   
+# Presentación  
+https://www.linkedin.com/in/bjlanza/   
 https://www.meetup.com/es-ES/blockchainleon/  
-https://www.linkedin.com/in/bjlanza/  
+
+https://odysee.com/@colmenasvq:0/meetupETH2.0:7  
+
+# Empleo  
+https://www.linkedin.com/salary/?trk=jobshome_linkedin_salary  
+
+https://www.linkedin.com/jobs/search/?geoId=105646813&keywords=blockchain&location=Espa%C3%B1a  
+
+# Redes  
+## Ethereum  
+https://ethereum.org/en/developers/learning-tools/  
+https://soliditylang.org/  
+https://www.trufflesuite.com/  
+https://web3js.readthedocs.io/en/v1.3.4/  
+https://docs.ethers.io/v5/    
+
+## Hyperledger  
+https://www.hyperledger.org/use/distributed-ledgers  
+https://github.com/hyperledger/fabric  
+https://github.com/hyperledger/besu  
+
+## Otros
+https://aeternity.com/#developer_tools  
+https://tendermint.com/  
+https://www.r3.com/  
+https://eos.io/  
