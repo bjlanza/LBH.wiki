@@ -23,7 +23,8 @@ https://docs.ethers.io/v5/
 ## Hyperledger  
 https://www.hyperledger.org/use/distributed-ledgers  
 https://github.com/hyperledger/fabric  
-https://github.com/hyperledger/besu  
+https://hyperledger-fabric.readthedocs.io/en/release-2.0/build_network.html  
+https://github.com/hyperledger/besu    
 
 ## Otros  
 https://www.rsk.co/es/  
@@ -32,8 +33,12 @@ https://tendermint.com/
 https://www.r3.com/  
 https://eos.io/  
 
-# Alastria  
+# Alastria y Otros Consorcios    
 https://alastria.io/ecos-y-sectoriales/  
+https://github.com/alastria  
+https://www.lacchain.net/  
+https://github.com/lacchain  
+https://ec.europa.eu/cefdigital/wiki/display/CEFDIGITAL/EBSI  
 
 ## Identidad Digital  
-https://cincodias.elpais.com/cincodias/2021/06/03/companias/1622727951_478634.html  
+https://cincodias.elpais.com/cincodias/2021/06/03/companias/1622727951_478634.html  https://cordis.europa.eu/project/id/871932/es  
