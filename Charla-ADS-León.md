@@ -7,6 +7,8 @@ https://www.meetup.com/es-ES/blockchainleon/
 
 https://odysee.com/@colmenasvq:0/meetupETH2.0:7  
 
+[Video 5 Minutos - Qué es Blockchain](https://www.youtube.com/watch?v=Yn8WGaO__ak&ab_channel=PlayGround)
+
 # Empleo  
 https://www.linkedin.com/salary/?trk=jobshome_linkedin_salary  
 
