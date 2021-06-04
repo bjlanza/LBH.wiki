@@ -41,4 +41,4 @@ https://github.com/lacchain
 https://ec.europa.eu/cefdigital/wiki/display/CEFDIGITAL/EBSI  
 
 ## Identidad Digital  
-https://cincodias.elpais.com/cincodias/2021/06/03/companias/1622727951_478634.html  https://cordis.europa.eu/project/id/871932/es  
+https://cincodias.elpais.com/cincodias/2021/06/03/companias/1622727951_478634.html  https://ec.europa.eu/cefdigital/wiki/display/CEFDIGITAL/Learn+about+EBSI  
